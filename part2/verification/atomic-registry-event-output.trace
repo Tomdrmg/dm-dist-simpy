@@ -1,0 +1,8 @@
+1.0 p0 WRITE invocation "1"
+3.0 p1 READ invocation
+5.0 p1 READ reply "1"
+7.0 p1 READ end "1"
+8.0 p2 READ invocation
+10.0 p2 READ reply "1"
+12.0 p2 READ end "1"
+22.0 p0 WRITE end

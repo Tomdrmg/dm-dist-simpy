@@ -1,0 +1,12 @@
+# SENT_AT SOURCE DESTINATIONS DELAY
+default 1
+
+# Delay the first WRITE to p2, p3 and p4
+1 p0 p2 20
+1 p0 p3 20
+1 p0 p4 20
+1 p0 p5 20
+
+# Delay the READ_ACK to p0, p1 so p2 uses p3, p4, p5 answers
+9 p0 p2 10
+9 p1 p2 10

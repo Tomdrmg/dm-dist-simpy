@@ -1,0 +1,16 @@
+[p0]
+1 WRITE 1
+3 WRITE 2
+
+[p1]
+1 READ
+2 READ
+
+[p2]
+1 READ
+3 READ
+
+[p3]
+
+[p4]
+4 WRITE 2
